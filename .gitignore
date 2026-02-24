@@ -1,0 +1,189 @@
+# ============================================================
+# SP500 Predictability Lab — .gitignore
+# ============================================================
+# Solo il codice sorgente va su git.
+# Dataset, artefatti ML, dipendenze, segreti, cache → esclusi.
+# ============================================================
+
+
+# ─── SEGRETI & CONFIGURAZIONE LOCALE ────────────────────────
+.env
+.env.*
+!.env.example
+
+
+# ─── PYTHON ─────────────────────────────────────────────────
+# virtualenv / venv
+.venv/
+venv/
+env/
+ENV/
+.Python
+
+# Cache interprete
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Distribuzione / packaging
+dist-python/
+build/
+*.egg-info/
+*.egg
+MANIFEST
+.eggs/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+
+# Mypy / type checkers
+.mypy_cache/
+.dmypy.json
+
+
+# ─── NODE / FRONTEND ────────────────────────────────────────
+node_modules/
+
+# Build Vite (servita da Flask, non va su git)
+dist/
+
+# TypeScript incremental info
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+
+# ─── DATASET & FILE DATI ────────────────────────────────────
+# CSV / Excel / JSON dati (scaricabili via script)
+data/
+datasets/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.jsonl
+
+# Parquet / Feather / HDF5
+*.parquet
+*.feather
+*.h5
+*.hdf5
+
+# Pickle / binari pandas
+*.pkl
+*.pickle
+
+
+# ─── DATABASE & CACHE PERSISTENTE ───────────────────────────
+# SQLite (market_cache.db generato a runtime)
+*.db
+*.sqlite
+*.sqlite3
+backend/market_cache.db
+
+
+# ─── MODELLI ML / ARTEFATTI TRAINING ────────────────────────
+# Pesi e checkpoint
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.tflite
+
+# TensorFlow / Keras
+saved_model/
+*.keras
+*.pb
+tf_model/
+checkpoint
+
+# Cartelle modelli scaricabili (es. Qwen, Gemma, LLaMA, ecc.)
+models/
+weights/
+checkpoints/
+llm/
+llms/
+huggingface/
+**/model_weights/
+
+# AutoGluon
+AutogluonModels/
+ag-*
+
+# CatBoost
+catboost_info/
+
+# MLflow / W&B / experiment tracking
+mlruns/
+wandb/
+mlflow/
+
+
+# ─── IMMAGINI & SCREENSHOT NON CODICE ───────────────────────
+# Screenshot UI / mockup (non asset del progetto)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.webp
+*.tiff
+# Eccezione: se vuoi includere asset nella cartella src/assets
+# !src/assets/**/*.png
+
+# Proposta / documenti privati
+proposta
+
+
+# ─── LOG & OUTPUT TEMPORANEI ────────────────────────────────
+logs/
+*.log
+*.out
+*.err
+reports/
+
+
+# ─── SISTEMA OPERATIVO ──────────────────────────────────────
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+
+
+# ─── EDITOR & IDE ───────────────────────────────────────────
+.vscode/settings.json
+.vscode/launch.json
+.vscode/*.code-workspace
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+.history/
+
+
+# ─── DOCUMENTI DI LAVORO / IMMAGINI PROGETTO ────────────────
+# File JPG/PNG di lavoro presenti nella root (mockup, screenshot)
+admin parte bassa.jpg
+admin.jpg
+home.jpg
+modelloB.jpg
+news.jpg
+index

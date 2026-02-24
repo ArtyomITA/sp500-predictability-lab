@@ -1,0 +1,47 @@
+/* Fase 0-1 Base styles: reset + typography + utilities */
+:root {
+  color-scheme: dark;
+  --surface-alt: hsl(var(--base-h),15%,18%);
+}
+
+/* Minimal modern reset */
+html { -webkit-text-size-adjust: 100%; }
+body { -webkit-font-smoothing: antialiased; }
+img,svg,video,canvas { display:block; max-width:100%; }
+button,input,select,textarea { font: inherit; }
+
+/* Typography scale helpers */
+.h1{font-size:var(--font-size-xxl);font-weight:700;line-height:1.1;margin:0 0 var(--space-5);} 
+.h2{font-size:var(--font-size-xl);font-weight:700;line-height:1.15;margin:0 0 var(--space-4);} 
+.h3{font-size:var(--font-size-lg);font-weight:600;line-height:1.2;margin:0 0 var(--space-3);} 
+.text-sm{font-size:var(--font-size-sm);} 
+.text-xs{font-size:var(--font-size-xs);} 
+
+/* Container */
+.container{width:100%;max-width:1200px;margin:0 auto;padding:0 var(--space-5);} 
+
+/* Focus ring universal */
+:focus-visible { outline:2px solid var(--focus-ring); outline-offset:2px; }
+
+/* Utility spacing (progressive adoption) */
+.u-mt-4{margin-top:var(--space-4);} .u-mb-4{margin-bottom:var(--space-4);} .u-gap-4{gap:var(--space-4);} 
+
+/* Fade / transitions */
+.fade-enter{opacity:0;transform:translateY(4px);} .fade-enter-active{opacity:1;transform:none;transition:opacity var(--dur-med) var(--ease-standard),transform var(--dur-med) var(--ease-standard);} 
+
+/* Card prime variant placeholder (adopt gradually) */
+.card--prime{background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));border:1px solid var(--outline-strong);box-shadow:0 0 0 1px rgba(255,255,255,.04),0 8px 24px -8px rgba(0,0,0,.6);} 
+
+/* Button refinement base (progressive): we won't remove old .btn yet */
+.btn{transition:background var(--dur-fast) var(--ease-standard),box-shadow var(--dur-fast) var(--ease-standard),transform var(--dur-fast) var(--ease-standard);} 
+.btn:hover:not(:disabled){box-shadow:0 0 0 1px var(--outline-faint),0 4px 14px -6px rgba(0,0,0,.5);} 
+.btn:active:not(:disabled){transform:translateY(1px);} 
+.btn.primary{background:var(--gradient-primary);} 
+.btn.ghost { background: transparent; color: var(--text-dim); border:1px solid var(--outline-faint); }
+.btn.ghost:hover { background: rgba(var(--primary-rgb),.08); color: var(--text); }
+
+/* Badge variants (progressively adopt) */
+.badge.metric{background:var(--surface-alt);border:1px solid var(--outline-faint);}
+
+/* Scrollbar subtle (webkit only) */
+*::-webkit-scrollbar{width:10px;height:10px;} *::-webkit-scrollbar-track{background:transparent;} *::-webkit-scrollbar-thumb{background:rgba(255,255,255,.12);border-radius:20px;} *::-webkit-scrollbar-thumb:hover{background:rgba(255,255,255,.2);} 

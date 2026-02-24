@@ -1,0 +1,76 @@
+:root {
+  /* Palette */
+  --bg: #0c1222;
+  --bg-elev: #111833;
+  --surface: #151c39;
+  --surface-2: #1d254b;
+  --text: #e8ecf8;
+  --muted: #a7b0ca;
+  --primary: #6aa9ff;
+  --primary-strong: #3d8bff;
+  --accent: #a8ffca;
+  --warning: #ffd95e;
+  --error: #ff6b6b;
+  --success: #4ade80;
+
+  /* Extended palette (fase 0) */
+  --primary-geom: #00b5ff;
+  --primary-glow: #37f3ff;
+  --accent-alt: #a56bff;
+  --surface-alt: #192043;
+  --outline-faint: rgba(255,255,255,.06);
+  --outline-strong: rgba(255,255,255,.18);
+  --focus-ring: #37f3ff;
+  --gradient-primary: linear-gradient(135deg,#00b5ff,#3d8bff);
+  --gradient-accent: linear-gradient(135deg,#a56bff,#6aa9ff);
+
+  /* Layout */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --shadow-sm: 0 2px 8px rgba(0,0,0,.25);
+  --shadow-md: 0 8px 24px rgba(0,0,0,.35);
+  --shadow-lg: 0 14px 40px rgba(0,0,0,.45);
+  --gap-1: 6px;
+  --gap-2: 10px;
+  --gap-3: 16px;
+  --gap-4: 24px;
+  --gap-5: 36px;
+
+  /* New spacing scale (non breaking; to adopt gradually) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* Typography */
+  --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --font-size-xs: clamp(11px,0.62vw,12px);
+  --font-size-sm: clamp(12px,0.7vw,13px);
+  --font-size-md: clamp(14px,0.85vw,15px);
+  --font-size-lg: clamp(18px,1.2vw,20px);
+  --font-size-xl: clamp(24px,1.8vw,28px);
+  --font-size-xxl: clamp(32px,2.8vw,40px);
+  --ease-standard: cubic-bezier(.4,.2,.2,1);
+  --dur-fast: 120ms;
+  --dur-med: 240ms;
+}
+
+html[data-theme='light'] {
+  --bg: #f7f9fc;
+  --bg-elev: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #eef2ff;
+  --text: #0d1226;
+  --muted: #5d6685;
+  --primary: #2251ff;
+  --primary-strong: #0037ff;
+  --accent: #12b886;
+  --warning: #b08900;
+  --error: #d93a3a;
+  --success: #2f9e44;
+}
