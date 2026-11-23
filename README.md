@@ -1,6 +1,8 @@
 # SP500 Predictability Lab
 
-> Progetto personale — full-stack lab per analizzare, visualizzare e predire serie storiche azionarie (focus S&P 500).
+By **Adrian Ciprian Iancu** · [GitHub](https://github.com/ArtyomITA) · [Hugging Face](https://huggingface.co/adriandj3) · [LinkedIn](https://www.linkedin.com/in/adrian-ciprian-iancu-a2a477391) · [site](https://artyomita.github.io/)
+
+> Progetto personale, full-stack lab per analizzare, visualizzare e predire serie storiche azionarie (focus S&P 500).
 
 UI dark futuristica (**Vite + React + TypeScript**) servita da un backend **Flask** con provider dati multipli, caching persistente e demo LSTM.
 
@@ -11,7 +13,7 @@ UI dark futuristica (**Vite + React + TypeScript**) servita da un backend **Flas
 | Frontend | React 18, TypeScript, Vite, React Router v6 |
 | Backend | Python 3.11, Flask, yfinance, pandas |
 | Caching | SQLite (persistente) + in-memory TTL |
-| ML (opzionale) | TensorFlow/Keras — LSTM demo |
+| ML (opzionale) | TensorFlow/Keras, LSTM demo |
 | Dati mercato | Yahoo Finance, Alpha Vantage, Twelve Data |
 | Notizie | NewsAPI, Alpha Vantage News, Marketaux |
 
@@ -65,7 +67,7 @@ MARKET_PROVIDER=yahoo   # yahoo | alpha | twelve
 
 Senza chiavi il progetto funziona con Yahoo Finance (nessuna registrazione richiesta).
 
-### 4. ML opzionale — LSTM demo
+### 4. ML opzionale: LSTM demo
 
 ```powershell
 pip install -r requirements-ml.txt
@@ -77,9 +79,9 @@ python scripts/train_lstm.py --symbol SPY --epochs 5
 | Endpoint | Metodo | Descrizione |
 |----------|--------|-------------|
 | `/api/health` | GET | Stato servizio + timestamp |
-| `/api/dataset` | GET | OHLCV giornaliero — params: `symbol`, `limit`, `provider`, `period` |
-| `/api/news` | GET | Notizie mercato — params: `query`, `limit` |
-| `/api/predict` | GET | Predizione SMA baseline — params: `symbol`, `lookback`, `horizon` |
+| `/api/dataset` | GET | OHLCV giornaliero, params: `symbol`, `limit`, `provider`, `period` |
+| `/api/news` | GET | Notizie mercato, params: `query`, `limit` |
+| `/api/predict` | GET | Predizione SMA baseline, params: `symbol`, `lookback`, `horizon` |
 | `/api/providers/status` | GET | Quali provider API sono configurati |
 
 **Formato OHLCV:** `{ date: YYYY-MM-DD, open, high, low, close, volume }`
